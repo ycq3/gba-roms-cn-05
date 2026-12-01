@@ -2,9 +2,159 @@
  "part": 5,
  "repo": "gba-roms-cn-05",
  "totalParts": 8,
- "count": 96,
- "totalBytes": 918030050,
+ "count": 111,
+ "totalBytes": 1006620723,
  "games": [
+  {
+   "id": "harvest-moon-more-friends-of-mineral-town-cn",
+   "title": "牧场物语：矿石镇的伙伴们 女孩版",
+   "file": "harvest-moon-more-friends-of-mineral-town-cn.zip",
+   "sortOrder": 3,
+   "sha256": "488d85b0ea048d9334d1c30f46fdc65b2181fa306e18379a351a14a0ac4aeb22",
+   "size": 16777216,
+   "zipSize": 5560171,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/27/20261127-180106-35a0247ef855.webp"
+  },
+  {
+   "id": "kirby-nightmare-in-dream-land",
+   "title": "星之卡比 梦之泉豪华版",
+   "file": "Kirby-Nightmare-in-Dream-Land.gba.zip",
+   "sortOrder": 4,
+   "sha256": "caa4e11b6102257939297710dc4b49f6cec307de67838b2e7b7627e81b155db8",
+   "size": 8388608,
+   "zipSize": 4574267,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/27/20261127-175035-5b3eb621a167.webp"
+  },
+  {
+   "id": "super-robot-taisen-d",
+   "title": "超级机器人大战D",
+   "file": "super-robot-taisen-d.zip",
+   "sortOrder": 32,
+   "sha256": "94b18dca5ce178c003ae7b243734418c587cb6e9a70092ae296b20f5f2f9ef51",
+   "size": 8388608,
+   "zipSize": 5427601,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111115-585c379414a2.jpg"
+  },
+  {
+   "id": "super-robot-taisen-j",
+   "title": "超级机器人大战J",
+   "file": "super-robot-taisen-j.zip",
+   "sortOrder": 33,
+   "sha256": "9da8fb4eec32bbce26356f2cc3bc2b04e8df9d0f12801f1d129d71c122615670",
+   "size": 17183552,
+   "zipSize": 10957411,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111134-fde6420e1195.jpg"
+  },
+  {
+   "id": "pokemon-crown",
+   "title": "宝可梦 王冠",
+   "file": "pokemon-crown.zip",
+   "sortOrder": 61,
+   "sha256": "82bb844c0538f4e09ebdff987f236645a8755cdb04fbe3c217a8ede28d4f2fe4",
+   "size": 33554432,
+   "zipSize": 9518095,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-133640-d0527632a755.png"
+  },
+  {
+   "id": "steel-empire",
+   "title": "钢铁帝国",
+   "file": "steel-empire.zip",
+   "sortOrder": 122,
+   "sha256": "7d51063dbd684836d7e8573b95f78c9b4d21a4fc53841473db5c2f5611514d10",
+   "size": 2097152,
+   "zipSize": 1223626,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-120253-2d6e7eb4d7ee.jpg"
+  },
+  {
+   "id": "pokemon-lets-go-eevee",
+   "title": "宝可梦 Let's Go! 伊布",
+   "file": "pokemon-lets-go-eevee.zip",
+   "sortOrder": 134,
+   "sha256": "949682379bb4ff02162cbc9364df287adb736374cd2a244c12c491d82164b353",
+   "size": 33554432,
+   "zipSize": 9148108,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-121234-2ab475ec6ec0.jpg"
+  },
+  {
+   "id": "metal-slug-advance",
+   "title": "合金弹头",
+   "file": "metal-slug-advance.gba.zip",
+   "sortOrder": 150,
+   "sha256": "32e9771d05e6b88a246090c107d31371d226b9408ebd555b2a0277b703b1aa8c",
+   "size": 8388608,
+   "zipSize": 3658218,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-185357-c29969cb02cf.webp"
+  },
+  {
+   "id": "wwe-road-to-wrestlemania-x8",
+   "title": "WWE 摔角狂热之路",
+   "file": "wwe-road-to-wrestlemania-x8.zip",
+   "sortOrder": 165,
+   "sha256": "5c973440eaac1911ee4ebc9f9c5f806e8cd1bdc22f815192b34c63f4cb52c784",
+   "size": 4194304,
+   "zipSize": 2064928,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-104033-02d59a0bbb62.webp"
+  },
+  {
+   "id": "pokemon-emerald-rebirth-reborn",
+   "title": "宝可梦：绿宝石重生",
+   "file": "pokemon-emerald-rebirth-reborn.zip",
+   "sortOrder": 177,
+   "sha256": "326c8e5f8a8d59e58174ab88d20f537a7f4e09895c6bfbbecc39926234e91bfc",
+   "size": 33554432,
+   "zipSize": 7002368,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105127-1489b07849a8.webp"
+  },
+  {
+   "id": "mega-man-zero-2",
+   "title": "洛克人Zero 2",
+   "file": "mega-man-zero-2.zip",
+   "sortOrder": 190,
+   "sha256": "4bb8b71ca8d50b5a8f0c737082d8f86c9ad31bd0abebddfa519b3af1ff3853a5",
+   "size": 8388608,
+   "zipSize": 4419168,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110058-2cbc5c8494c0.webp"
+  },
+  {
+   "id": "yoshi-topsy-turvy",
+   "title": "耀西的万有引力",
+   "file": "yoshi-topsy-turvy.zip",
+   "sortOrder": 199,
+   "sha256": "0a65d4c44c4cb8036ca2bd36a3ed14286fb1a285f6849639672181d2fe1ad6e8",
+   "size": 8388608,
+   "zipSize": 3928773,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110923-4bf19cd097d1.webp"
+  },
+  {
+   "id": "super-mario-advance-4-super-mario-bros-3",
+   "title": "超级马里奥高级版4：超级马里奥兄弟3",
+   "file": "super-mario-advance-4-super-mario-bros-3.zip",
+   "sortOrder": 202,
+   "sha256": "d99f8e5288b9ae17bdb3cc440cdc6870f5ea0fa99f6eb6c22a5a1197ad7f62d9",
+   "size": 4194304,
+   "zipSize": 2431197,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111024-2a822099553c.webp"
+  },
+  {
+   "id": "tekken-advance",
+   "title": "铁拳GBA",
+   "file": "tekken-advance.zip",
+   "sortOrder": 204,
+   "sha256": "09fc5ec1649ec162da49044d6ecc84d5c74938ee315b902642bfda0728a95333",
+   "size": 8388608,
+   "zipSize": 6228939,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111052-c55c5443a962.webp"
+  },
+  {
+   "id": "2-games-in-1-dragon-ball-z-buus-fury-dragon-ball-gt-transformation",
+   "title": "龙珠Z合集：布欧的怒火 + 龙珠GT：变身",
+   "file": "2-games-in-1-dragon-ball-z-buus-fury-dragon-ball-gt-transformation.zip",
+   "sortOrder": 210,
+   "sha256": "6ae7ce9bb46c262423ea7a95f57cce742f1f05802f94b8706b174760e1791312",
+   "size": 16777216,
+   "zipSize": 12447803,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111413-785c169e466f.webp"
+  },
   {
    "id": "zui-zhong-huan-xiang-iiiadvance",
    "title": "最终幻想I, II Advance[盗版&西门吹雪&岬大空](汉化修正版v20200619)(简)(JP)(128Mb)",
